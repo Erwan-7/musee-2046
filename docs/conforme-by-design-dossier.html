@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dossier Conforme by Design — Musée des Souvenirs de 2046 (Max 4 pages)</title>
+    <style>
+      @page {
+        size: A4;
+        margin: 14mm 15mm;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        color: #111827;
+        font-size: 9.6pt;
+        line-height: 1.45;
+        margin: 0;
+      }
+      .page {
+        page-break-after: always;
+      }
+      .page:last-child {
+        page-break-after: auto;
+      }
+      header {
+        border-bottom: 2.5px solid #0f172a;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+      }
+      .eyebrow {
+        font-family: Consolas, monospace;
+        font-size: 8pt;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #0f766e;
+        font-weight: 700;
+      }
+      h1 {
+        font-family: Georgia, serif;
+        font-size: 18pt;
+        margin: 4px 0 2px;
+        color: #0f172a;
+      }
+      h2 {
+        font-family: Georgia, serif;
+        font-size: 12.5pt;
+        margin: 12px 0 6px;
+        color: #0f172a;
+        border-left: 3.5px solid #b45309;
+        padding-left: 8px;
+      }
+      h3 {
+        font-size: 10.2pt;
+        margin: 8px 0 4px;
+        color: #1e293b;
+      }
+      p {
+        margin: 0 0 7px;
+      }
+      ul, ol {
+        margin: 0 0 8px;
+        padding-left: 18px;
+      }
+      li {
+        margin-bottom: 3px;
+      }
+      code {
+        font-family: Consolas, monospace;
+        font-size: 8.6pt;
+        background: #f1f5f9;
+        padding: 1px 4px;
+        border-radius: 2px;
+      }
+      .box {
+        background: #f8fafc;
+        border: 1px solid #cbd5e1;
+        padding: 9px 11px;
+        margin: 8px 0;
+      }
+      .box-green {
+        background: #f0fdf4;
+        border: 1px solid #86efac;
+        border-left: 4px solid #15803d;
+        padding: 9px 11px;
+        margin: 8px 0;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 8.5pt;
+        margin: 8px 0;
+      }
+      th, td {
+        border: 1px solid #cbd5e1;
+        padding: 5px 6px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #0f172a;
+        color: #f8fafc;
+        font-family: Consolas, monospace;
+        font-size: 7.8pt;
+        text-transform: uppercase;
+      }
+      .grid-2 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      .footer-note {
+        margin-top: 12px;
+        padding-top: 6px;
+        border-top: 1px solid #cbd5e1;
+        font-size: 8pt;
+        color: #475569;
+        display: flex;
+        justify-content: space-between;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- PAGE 1 -->
+    <section class="page">
+      <header>
+        <div class="eyebrow">Défi « Conforme by Design » • IUT de Bayonne et du Pays Basque • Nuit de l’Info 2026</div>
+        <h1>Dossier de Conformité RGPD — Le Musée des Souvenirs de 2046</h1>
+        <p style="margin: 0; color: #334155;">
+          Preuve technique et juridique d’un site web conforme dès sa conception (<em>Privacy by Design</em>) — 4 pages maximum.
+        </p>
+      </header>
+
+      <div class="box-green">
+        <strong>Synthèse exécutive pour le jury :</strong> Le site <em>Musée des Souvenirs de 2046</em> est immédiatement exploitable en production sans risque de sanction CNIL : <strong>0 cookie</strong>, <strong>0 adresse IP stockée</strong>, <strong>0 police Google Fonts</strong>, <strong>0 CDN ou SDK tiers</strong>, mesure d’audience maison exemptée de consentement accessible en lecture libre sur <code>/stats</code>, et 2 boutons de partage en liens hypertextes purs.
+      </div>
+
+      <h2>1. Identification du projet &amp; accès jury</h2>
+      <table>
+        <tbody>
+          <tr>
+            <th style="width: 30%;">Application</th>
+            <td><strong>Le Musée des Souvenirs de 2046</strong> — Sujet national Nuit de l’Info 2026 (20e édition)</td>
+          </tr>
+          <tr>
+            <th>Dépôt GitHub public</th>
+            <td><code>https://github.com/Erwan-7/musee-2046</code> (code source 100 % auditable)</td>
+          </tr>
+          <tr>
+            <th>URL de déploiement (Netlify)</th>
+            <td><code>https://musee-2046.netlify.app</code> (remplaçable par l’URL Netlify finale de l’équipe)</td>
+          </tr>
+          <tr>
+            <th>Accès libre Mesure d’audience</th>
+            <td><code>/stats</code> (lecture publique sans authentification + bouton de Visite Témoin intégré)</td>
+          </tr>
+          <tr>
+            <th>Accès Mentions &amp; Confidentialité</th>
+            <td><code>/legal</code> (Mentions légales LCEN, Politique de confidentialité Art. 13, Registre Art. 30)</td>
+          </tr>
+          <tr>
+            <th>Responsable &amp; Contact RGPD</th>
+            <td>Erwan — <code>epicardalvarez@gmail.com</code> (délai légal de réponse : ≤ 1 mois, art. 12.3 RGPD)</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>2. Architecture « Privacy by Design » (Article 25 RGPD)</h2>
+      <p>
+        Plutôt que d’ajouter un bandeau de consentement complexe pour masquer des traceurs superflus, nous avons éliminé toute collecte de données personnelles à la racine :
+      </p>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Zéro fuite côté navigateur</h3>
+          <ul>
+            <li><strong>Polices 100 % système</strong> (Georgia, Segoe UI, Consolas) : 0 requête vers <code>fonts.googleapis.com</code> ou <code>fonts.gstatic.com</code>.</li>
+            <li><strong>Illustrations 100 % SVG inline</strong> &amp; sons <strong>Web Audio API</strong> : 0 ressource CDN externe.</li>
+            <li><strong>En-têtes HTTP stricts</strong> (<code>netlify.toml</code>) :
+              <code>Content-Security-Policy: default-src 'self'</code>,
+              <code>Referrer-Policy: no-referrer</code>,
+              <code>Permissions-Policy: camera=(), microphone=(), geolocation=()</code>.
+            </li>
+          </ul>
+        </div>
+        <div class="box">
+          <h3>Zéro cookie &amp; zéro fingerprinting</h3>
+          <ul>
+            <li><strong>Aucun cookie</strong> (ni publicitaire, ni analytique, ni technique) n’est déposé.</li>
+            <li><strong>Aucune écriture persistante</strong> dans <code>localStorage</code> ou <code>IndexedDB</code> : les préférences d’accessibilité (contraste AAA, taille de police) et les Jetons de Mémoire restent en RAM volatile et disparaissent à la fermeture de l’onglet.</li>
+            <li><strong>Aucun identifiant unique</strong> : aucun hash IP+User-Agent, aucun canvas fingerprint.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span>Musée des Souvenirs de 2046 — Dossier Conforme by Design</span>
+        <span>Page 1 / 4</span>
+      </div>
+    </section>
+
+    <!-- PAGE 2 -->
+    <section class="page">
+      <header>
+        <div class="eyebrow">Preuve opérationnelle • Partager et mesurer sans pister</div>
+        <h1>Mesure d’Audience Exemptée &amp; Protocole de Visite Témoin</h1>
+      </header>
+
+      <h2>3. Mesure d’audience maison conforme CNIL (Délibération 2020-091)</h2>
+      <p>
+        En application de l’article 82 de la loi Informatique et Libertés et des recommandations CNIL sur les solutions de mesure d’audience exemptées de consentement, notre endpoint <code>netlify/functions/analytics.mjs</code> (exposé sous <code>/api/analytics</code>) applique une minimisation radicale :
+      </p>
+      <ul>
+        <li><strong>Payload strictement limité à 2 champs :</strong> <code>{ "path": "/galerie-sport", "date": "2026-12-04" }</code>.</li>
+        <li><strong>Normalisation préalable :</strong> les paramètres d’URL (<code>?query=...</code>) et ancres (<code>#hash</code>) sont supprimés côté client et côté serveur afin d’empêcher toute fuite accidentelle d’un paramètre identifiant.</li>
+        <li><strong>Absence d’authentification/cookie :</strong> appel <code>fetch('/api/analytics', { credentials: 'omit' })</code>.</li>
+        <li><strong>Aucune conservation d’adresse IP ni d’en-tête User-Agent</strong> dans le stockage applicatif : seules des sommes agrégées par route et par jour UTC sont incrémentées.</li>
+        <li><strong>Finalité strictement limitée</strong> à la production de statistiques anonymes de fréquentation par salle du musée, sans recoupement ni transmission à des tiers.</li>
+      </ul>
+
+      <div class="box-green">
+        <h3>Protocole exact de « Visite Témoin » pour le jury (vérification en 30 secondes)</h3>
+        <ol>
+          <li>Ouvrir les DevTools du navigateur (onglet <strong>Réseau / Network</strong> + onglet <strong>Application → Cookies</strong>).</li>
+          <li>Naviguer sur une page cible, par exemple <code>/galerie-sport</code> ou <code>/table-souvenirs</code> (ou cliquer directement sur le bouton <em>« Déclencher une visite témoin (/visite-temoin-jury) »</em> sur <code>/stats</code>).</li>
+          <li>Vérifier dans l’onglet <strong>Network</strong> qu’une seule requête interne <code>POST /api/analytics</code> est émise avec pour seul corps <code>{"path":"...","date":"AAAA-MM-JJ"}</code> et qu’<strong>aucune requête tierce</strong> ne part.</li>
+          <li>Vérifier dans l’onglet <strong>Application → Cookies</strong> que la liste des cookies est strictement <strong>vide (0)</strong>.</li>
+          <li>Ouvrir <code>/stats</code> : la visite témoin apparaît immédiatement dans le compteur total, la répartition par route et le tableau journalier UTC.</li>
+        </ol>
+      </div>
+
+      <h2>4. Boutons de partage vers 2 réseaux sociaux sans traceur</h2>
+      <p>
+        Le composant <code>src/components/ShareBar.tsx</code> présent sur l’ensemble des pages propose deux boutons de partage vers <strong>Bluesky</strong> et <strong>LinkedIn</strong> (plus une copie locale d’URL) conçus selon le principe <em>Privacy by Design</em> :
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Réseau social</th>
+            <th>Implémentation technique</th>
+            <th>Requêtes avant clic</th>
+            <th>Protection navigateur</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Bluesky</strong></td>
+            <td>Lien HTML statique <code>https://bsky.app/intent/compose?text=...</code></td>
+            <td><strong>0 requête</strong>, 0 SDK, 0 pixel</td>
+            <td><code>target="_blank" rel="noopener noreferrer"</code></td>
+          </tr>
+          <tr>
+            <td><strong>LinkedIn</strong></td>
+            <td>Lien HTML statique <code>https://www.linkedin.com/sharing/share-offsite/?url=...</code></td>
+            <td><strong>0 requête</strong>, 0 SDK, 0 pixel</td>
+            <td><code>target="_blank" rel="noopener noreferrer"</code></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Aucune donnée n’est transmise aux réseaux sociaux lors du chargement de nos pages. L’utilisateur reste entièrement maître de l’action en cliquant volontairement sur le lien de partage.
+      </p>
+
+      <div class="footer-note">
+        <span>Musée des Souvenirs de 2046 — Dossier Conforme by Design</span>
+        <span>Page 2 / 4</span>
+      </div>
+    </section>
+
+    <!-- PAGE 3 -->
+    <section class="page">
+      <header>
+        <div class="eyebrow">Article 30 RGPD &amp; LCEN • Exactitude juridique totale</div>
+        <h1>Registre des Activités de Traitement &amp; Sous-Traitants</h1>
+      </header>
+
+      <h2>5. Registre des traitements (Article 30 RGPD)</h2>
+      <p>
+        Le registre ci-dessous est strictement identique à celui publié sur la page <code>/legal#registre</code> du site : aucune contradiction entre la documentation juridique et le code réellement exécuté.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Activité de traitement</th>
+            <th>Finalité précise</th>
+            <th>Base légale (Art. 6)</th>
+            <th>Catégories de données</th>
+            <th>Conservation</th>
+            <th>Destinataires / Sous-traitants</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Mesure d’audience agrégée</strong> (<code>/api/analytics</code>)</td>
+            <td>Suivre la fréquentation par salle du musée et permettre l’audit public sur <code>/stats</code>.</td>
+            <td>Intérêt légitime (art. 6.1.f) ; exempté de consentement (CNIL 2020-091).</td>
+            <td>Uniquement <code>path</code> normalisé et <code>date</code> (jour UTC). Zéro IP, zéro cookie.</td>
+            <td>Max 30 jours glissants (durée d’instance serverless).</td>
+            <td>Netlify, Inc. (hébergement fonction serverless).</td>
+          </tr>
+          <tr>
+            <td><strong>Journaux techniques HTTP</strong> (CDN)</td>
+            <td>Sécurité réseau, disponibilité, lutte anti-DDoS.</td>
+            <td>Intérêt légitime (art. 6.1.f — sécurité infrastructure).</td>
+            <td>Logs techniques d’accès gérés directement par l’hébergeur.</td>
+            <td>30 jours maximum (politique standard Netlify).</td>
+            <td>Netlify, Inc. (États-Unis — encadré par DPF UE–US et CCT).</td>
+          </tr>
+          <tr>
+            <td><strong>Adaptation IA contextuelle</strong> (<code>/api/ai</code>)</td>
+            <td>Fournir des indices Croupier (CGI) et adapter le ton Débutant/Expert (Decathlon N4).</td>
+            <td>Exécution du service demandé par l’utilisateur (art. 6.1.b).</td>
+            <td>Identifiant technique de carte/produit + niveau choisi. Aucune donnée personnelle ni champ libre.</td>
+            <td>0 jour (calcul éphémère en RAM, aucune base de données).</td>
+            <td>Netlify Functions (et Google Gemini API uniquement si variable serveur <code>GEMINI_API_KEY</code> activée).</td>
+          </tr>
+          <tr>
+            <td><strong>Préférences d’accessibilité &amp; Jetons</strong></td>
+            <td>Afficher contraste AAA, lecture épurée, taille texte, synthèse vocale et solde de jetons virtuels.</td>
+            <td>Hors champ transfert (état local strictement volatil).</td>
+            <td>État React en mémoire vive du navigateur uniquement.</td>
+            <td>Durée de l’onglet (effacé à la fermeture).</td>
+            <td>Aucun (traitement 100 % client, <code>speechSynthesis</code> natif).</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>6. Sous-traitants, transferts hors UE &amp; droits des personnes</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Hébergeur &amp; Transferts internationaux</h3>
+          <p>
+            <strong>Netlify, Inc.</strong> — 512 2nd Street, Suite 200, San Francisco, CA 94107, USA.
+            Les transferts liés aux requêtes HTTP techniques vers le CDN sont encadrés par le
+            <em>Data Privacy Framework (DPF) UE–États-Unis</em> ainsi que par les Clauses Contractuelles Types (CCT) de la Commission européenne.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Exercice des droits (Art. 15 à 22 RGPD)</h3>
+          <p>
+            Tout visiteur dispose des droits d’accès, rectification, effacement, limitation et opposition via <code>epicardalvarez@gmail.com</code> (réponse ≤ 1 mois), ainsi que du droit d’introduire une réclamation auprès de la <strong>CNIL</strong> (3 Place de Fontenoy, 75007 Paris — <code>cnil.fr</code>).
+          </p>
+        </div>
+      </div>
+
+      <h2>7. Mentions légales LCEN (Loi n° 2004-575, Art. 6)</h2>
+      <p>
+        Les mentions légales publiées sur <code>/legal#mentions</code> précisent l’identité de l’éditeur étudiant, le contact électronique, la raison sociale et l’adresse complète de l’hébergeur Netlify, la nature open-source du code, l’usage pédagogique des fiches produits Decathlon/Van Rysel, ainsi que l’absence totale d’argent réel dans le module Casino mémoriel.
+      </p>
+
+      <div class="footer-note">
+        <span>Musée des Souvenirs de 2046 — Dossier Conforme by Design</span>
+        <span>Page 3 / 4</span>
+      </div>
+    </section>
+
+    <!-- PAGE 4 -->
+    <section class="page">
+      <header>
+        <div class="eyebrow">Vérification croisée • Synergie des 5 défis Nuit de l’Info 2026</div>
+        <h1>Preuves d’Audit Technique &amp; Checklist Jury</h1>
+      </header>
+
+      <h2>8. Vérification de cohérence entre le code et le droit</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Point de contrôle juridique / technique</th>
+            <th>Fichier source vérifiable</th>
+            <th>Statut</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Absence totale de police Google Fonts ou de CDN externe</td>
+            <td><code>index.html</code>, <code>src/index.css</code>, <code>netlify.toml</code> (CSP)</td>
+            <td><strong>VALIDÉ (0 appel tiers)</strong></td>
+          </tr>
+          <tr>
+            <td>Absence totale de cookie et de <code>localStorage</code> de suivi</td>
+            <td><code>src/services/analytics.ts</code>, <code>src/context/*</code></td>
+            <td><strong>VALIDÉ (0 cookie)</strong></td>
+          </tr>
+          <tr>
+            <td>2 boutons de partage sociaux sans SDK ni traceur</td>
+            <td><code>src/components/ShareBar.tsx</code> (Bluesky &amp; LinkedIn)</td>
+            <td><strong>VALIDÉ (liens purs)</strong></td>
+          </tr>
+          <tr>
+            <td>Mesure d’audience réelle + page <code>/stats</code> publique + Visite Témoin</td>
+            <td><code>netlify/functions/analytics.mjs</code>, <code>src/pages/StatsPage.tsx</code></td>
+            <td><strong>VALIDÉ (testé unitairement)</strong></td>
+          </tr>
+          <tr>
+            <td>Mentions légales + Politique de confidentialité + Registre Art. 30 exacts</td>
+            <td><code>src/pages/LegalPage.tsx</code></td>
+            <td><strong>VALIDÉ (0 contradiction)</strong></td>
+          </tr>
+          <tr>
+            <td>Synthèse vocale &amp; audio sans librairie externe ni envoi vocal au cloud</td>
+            <td><code>src/context/AccessibilityContext.tsx</code>, <code>src/services/webAudio.ts</code></td>
+            <td><strong>VALIDÉ (100 % local)</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>9. Synergie avec les 4 autres défis partenaires</h2>
+      <div class="grid-2">
+        <div class="box">
+          <h3>Red Bull — Mémoire &lt; 300 Mo</h3>
+          <p>
+            Le refus des SDK tiers, polices distantes, WebGL et librairies lourdes profite directement à l’empreinte mémoire : découpage <code>React.lazy</code> par page, Three.js chargé à la demande, textures générées par code (0 image), nettoyage systématique des timers/écouteurs (<code>useEffect</code>) et indicateur RAM temps réel dans le bandeau supérieur.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Toyota TPS — Qualité &amp; Kaizen</h3>
+          <p>
+            Pipeline CI GitHub Actions (<code>.github/workflows/ci-tps.yml</code>), configuration <code>sonar-project.properties</code> (rapport <code>coverage/lcov.info</code> généré par Vitest + V8), ESLint strict sans erreur, et commits atomiques réguliers documentant chaque amélioration.
+          </p>
+        </div>
+        <div class="box">
+          <h3>CGI — Casino + IA (0 € réel)</h3>
+          <p>
+            « La Table des Souvenirs » (<code>/table-souvenirs</code>) mêle Jetons de Mémoire virtuels, jeu « Vrai 2046 ou Bluff IA », Roulette Temporelle, sons Web Audio (0 Ko), badges croupier, page 404 « Tapis vert » et Easter Egg <code>777</code>.
+          </p>
+        </div>
+        <div class="box">
+          <h3>Decathlon — Produit Caméléon (N1–N4)</h3>
+          <p>
+            L’Aile Sport (<code>/galerie-sport</code>) adapte entièrement son UI entre les chaussettes Van Rysel RCR 500 et le vélo Gravel GRVL AF (géométrie SVG, Atelier, Seconde Vie, guide des tailles, mode lecture épurée, synthèse vocale et tri IA des avis Débutant/Expert).
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        <span>Musée des Souvenirs de 2046 — Dossier Conforme by Design (Fin du document)</span>
+        <span>Page 4 / 4</span>
+      </div>
+    </section>
+  </body>
+</html>

@@ -1,0 +1,239 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 2438 >>
+stream
+0.06 0.11 0.17 rg
+42 790 511 26 re f
+1 1 1 rg
+BT /F2 9 Tf 52 800 Td (DOSSIER CONFORME BY DESIGN - IUT DE BAYONNE \(PAGE 1/4\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 15 Tf 42 760 Td (Le Musee des Souvenirs de 2046 - Conformite RGPD) Tj ET
+0.70 0.45 0.08 RG 1.5 w 42 752 m 553 752 l S
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 732 Td (Nuit de l Info 2026 \(20e edition\) - Synthese juridique et technique verifiable) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 707 Td (1. IDENTIFICATION DU PROJET & ACCES JURY) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 690 Td (- Application : Le Musee des Souvenirs de 2046 \(React + Vite + TypeScript\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 675 Td (- Depot GitHub public : https://github.com/Erwan-7/musee-2046) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 660 Td (- Deploiement Netlify : https://musee-2046.netlify.app) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 645 Td (- Mesure d audience publique \(sans login\) : /stats) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 630 Td (- Mentions legales, Confidentialite & Registre Art. 30 : /legal) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 615 Td (- Contact responsable RGPD : Erwan \(epicardalvarez@gmail.com\) - reponse <= 1 mois) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 590 Td (2. ARCHITECTURE PRIVACY BY DESIGN \(ARTICLE 25 RGPD\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 573 Td (- ZERO cookie \(ni publicitaire, ni analytique, ni technique\) depose sur le terminal.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 558 Td (- ZERO adresse IP stockee, ZERO empreinte navigateur \(fingerprinting\), ZERO localStorage.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 543 Td (- ZERO police Google Fonts et ZERO CDN externe : polices 100% systeme + SVG inline.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 528 Td (- En-tetes HTTP stricts dans netlify.toml :) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 513 Td (    Content-Security-Policy: default-src self; font-src self; connect-src self) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 498 Td (    Referrer-Policy: no-referrer) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 483 Td (    Permissions-Policy: camera=\(\), microphone=\(\), geolocation=\(\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 468 Td (- Synthese vocale \(window.speechSynthesis\) et bruitages \(Web Audio API\) 100% locaux.) Tj ET
+0.75 0.80 0.85 RG 0.7 w 42 42 m 553 42 l S
+0.35 0.42 0.50 rg
+BT /F1 8 Tf 42 28 Td (Musee des Souvenirs de 2046 - Nuit de l Info 2026 - Conforme by Design) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 2559 >>
+stream
+0.06 0.11 0.17 rg
+42 790 511 26 re f
+1 1 1 rg
+BT /F2 9 Tf 52 800 Td (DOSSIER CONFORME BY DESIGN - MESURE & PARTAGE \(PAGE 2/4\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 15 Tf 42 760 Td (Mesure d Audience Exemptee CNIL & Visite Temoin) Tj ET
+0.70 0.45 0.08 RG 1.5 w 42 752 m 553 752 l S
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 732 Td (3. MESURE D AUDIENCE MAISON EXEMPT\311E DE CONSENTEMENT \(CNIL 2020-091\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 715 Td (- Endpoint serverless : netlify/functions/analytics.mjs \(expose sur /api/analytics\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 700 Td (- Donnees transmises : UNIQUEMENT { "path": "/salles", "date": "2026-12-04" }.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 685 Td (- Normalisation stricte : suppression des query strings \(?...\) et ancres \(#...\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 670 Td (- Appel fetch sans identifiant : credentials: "omit". Aucune IP ni User-Agent conserves.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 655 Td (- Finalite unique : statistiques agregees par salle du musee, consultables sur /stats.) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 630 Td (PROTOCOLE EXACT DE VISITE TEMOIN POUR LE JURY :) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 613 Td (  1. Ouvrir DevTools -> onglet Network et onglet Application > Cookies \(verifier : 0 cookie\).) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 598 Td (  2. Visiter /galerie-sport, /table-souvenirs ou cliquer sur le bouton Visite Temoin sur /stats.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 583 Td (  3. Verifier dans Network qu aucune requete tierce ne part et que POST /api/analytics) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 568 Td (     n envoie que { path, date }.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 553 Td (  4. Actualiser /stats : la visite temoin apparait immediatement dans les compteurs.) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 528 Td (4. DEUX BOUTONS DE PARTAGE SOCIAL SANS TRACEUR \(src/components/ShareBar.tsx\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 511 Td (- Bluesky  : lien pur <a href="https://bsky.app/intent/compose?..." rel="noopener noreferrer">) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 496 Td (- LinkedIn : lien pur <a href="https://www.linkedin.com/sharing/share-offsite/?..." rel="noopener noreferrer">) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 481 Td (- 0 SDK JavaScript, 0 pixel, 0 requete reseau avant clic volontaire de l utilisateur.) Tj ET
+0.75 0.80 0.85 RG 0.7 w 42 42 m 553 42 l S
+0.35 0.42 0.50 rg
+BT /F1 8 Tf 42 28 Td (Musee des Souvenirs de 2046 - Nuit de l Info 2026 - Conforme by Design) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 2703 >>
+stream
+0.06 0.11 0.17 rg
+42 790 511 26 re f
+1 1 1 rg
+BT /F2 9 Tf 52 800 Td (DOSSIER CONFORME BY DESIGN - REGISTRE ART. 30 \(PAGE 3/4\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 15 Tf 42 760 Td (Registre des Activites de Traitement \(Article 30 RGPD\)) Tj ET
+0.70 0.45 0.08 RG 1.5 w 42 752 m 553 752 l S
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 732 Td (5. REGISTRE DES TRAITEMENTS \(MIROIR EXACT DE /legal#registre\)) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 705 Td ([Traitement 1] Mesure d audience agregee \(/api/analytics\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 688 Td (- Finalite : statistiques de frequentation par salle | Base : Interet legitime \(art. 6.1.f\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 673 Td (- Exemption : Deliberation CNIL 2020-091 \(art. 82 LIL\) | Donnees : path + date UTC uniquement) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 658 Td (- Conservation : max 30 jours glissants | Sous-traitant : Netlify, Inc.) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 633 Td ([Traitement 2] Journaux techniques HTTP CDN \(securite infrastructure\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 616 Td (- Finalite : disponibilite et protection anti-DDoS | Base : Interet legitime \(art. 6.1.f\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 601 Td (- Conservation : 30 jours max | Sous-traitant : Netlify, Inc. \(US - DPF UE-US & CCT\)) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 576 Td ([Traitement 3] Adaptation IA contextuelle \(/api/ai - Casino CGI & Decathlon N4\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 559 Td (- Finalite : indices Croupier & adaptation Debutant/Expert | Base : Service demande \(art. 6.1.b\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 544 Td (- Donnees : ID carte/produit + niveau choisi \(0 donnee personnelle, 0 journalisation\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 529 Td (- Conservation : 0 jour \(RAM ephemere\) | Sous-traitant : Netlify \(+ Gemini API si cle serveur\)) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 504 Td ([Traitement 4] Accessibilite & Jetons de Memoire \(0 EUR argent reel\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 487 Td (- Etat React 100% volatil en RAM navigateur, efface a la fermeture de l onglet.) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 462 Td (6. HEBERGEUR & DROITS DES PERSONNES \(LCEN + RGPD ART. 15-22\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 445 Td (- Hebergeur : Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, USA.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 430 Td (- Droits d acces/effacement/opposition : epicardalvarez@gmail.com | Recours : CNIL \(cnil.fr\).) Tj ET
+0.75 0.80 0.85 RG 0.7 w 42 42 m 553 42 l S
+0.35 0.42 0.50 rg
+BT /F1 8 Tf 42 28 Td (Musee des Souvenirs de 2046 - Nuit de l Info 2026 - Conforme by Design) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 2709 >>
+stream
+0.06 0.11 0.17 rg
+42 790 511 26 re f
+1 1 1 rg
+BT /F2 9 Tf 52 800 Td (DOSSIER CONFORME BY DESIGN - AUDIT & SYNERGIES \(PAGE 4/4\)) Tj ET
+0.06 0.09 0.16 rg
+BT /F2 15 Tf 42 760 Td (Preuves d Audit Technique & Synergie des 5 Defis) Tj ET
+0.70 0.45 0.08 RG 1.5 w 42 752 m 553 752 l S
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 732 Td (7. CHECKLIST DE COHERENCE CODE / DROIT \(0 CONTRADICTION\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 715 Td ([OK] 0 police Google Fonts / 0 CDN externe \(index.html, src/index.css, netlify.toml\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 700 Td ([OK] 0 cookie / 0 localStorage de pistage \(src/services/analytics.ts\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 685 Td ([OK] 2 boutons de partage sans traceur : Bluesky + LinkedIn \(src/components/ShareBar.tsx\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 670 Td ([OK] Mesure d audience reelle + /stats public + Visite Temoin \(src/pages/StatsPage.tsx\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 655 Td ([OK] Mentions legales LCEN + Confidentialite + Registre Art. 30 \(src/pages/LegalPage.tsx\)) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 640 Td ([OK] Audio Web Audio API \(0 Ko\) & SpeechSynthesis 100% locaux navigateur) Tj ET
+0.06 0.35 0.30 rg
+BT /F2 10.5 Tf 42 615 Td (8. SYNERGIES AVEC LES 4 AUTRES DEFIS PARTENAIRES) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 598 Td (- Toyota TPS \(Qualite & CI\) : GitHub Actions \(.github/workflows/ci-tps.yml\),) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 583 Td (  sonar-project.properties, ESLint strict \(0 erreur\), Vitest + LCOV, >= 20 commits Kaizen.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 568 Td (- Red Bull \(Memoire < 300 Mo\) : React.lazy par route, Three.js a la demande, textures procedurales \(0 image\),) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 553 Td (  nettoyage strict des useEffect/timers, moniteur RAM integre dans le bandeau.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 538 Td (- CGI \(Casino + IA, 0 EUR reel\) : Table des Souvenirs \(/table-souvenirs\), cartes Vrai/Bluff IA,) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 523 Td (  Roulette Temporelle, Web Audio API, badges Croupier, Easter Egg 777, 404 Tapis Vert.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 508 Td (- Decathlon \(Produit Cameleon N1-N4\) : Galerie Sport \(/galerie-sport\), metamorphose) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 493 Td (  Chaussettes Van Rysel vs Gravel GRVL AF, geometrie SVG, Atelier, Seconde Vie, A11y & IA.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 9.4 Tf 42 468 Td (Fin du dossier reglementaire Conforme by Design \(4 pages / 4 max\).) Tj ET
+0.75 0.80 0.85 RG 0.7 w 42 42 m 553 42 l S
+0.35 0.42 0.50 rg
+BT /F1 8 Tf 42 28 Td (Musee des Souvenirs de 2046 - Nuit de l Info 2026 - Conforme by Design) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000135 00000 n 
+0000000232 00000 n 
+0000000334 00000 n 
+0000002824 00000 n 
+0000002960 00000 n 
+0000005571 00000 n 
+0000005707 00000 n 
+0000008462 00000 n 
+0000008599 00000 n 
+0000011361 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+11499
+%%EOF
