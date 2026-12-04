@@ -30,7 +30,7 @@ const pages = [
       '1. IDENTIFICATION DU PROJET & ACCES JURY',
       '- Application : Le Musee des Souvenirs de 2046 (React + Vite + TypeScript)',
       '- Depot GitHub public : https://github.com/Erwan-7/musee-2046',
-      '- Deploiement Netlify : https://musee-2046.netlify.app',
+      '- Deploiement Netlify : https://musee2046.netlify.app',
       '- Mesure d audience publique (sans login) : /stats',
       '- Mentions legales, Confidentialite & Registre Art. 30 : /legal',
       '- Contact responsable RGPD : Erwan (epicardalvarez@gmail.com) - reponse <= 1 mois',

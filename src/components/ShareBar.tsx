@@ -15,7 +15,7 @@ export function ShareBar({ title, path }: ShareBarProps) {
   const origin =
     typeof window !== 'undefined' && window.location.origin !== 'null'
       ? window.location.origin
-      : 'https://musee-2046.netlify.app';
+      : 'https://musee2046.netlify.app';
   const currentUrl = path
     ? `${origin}${path}`
     : typeof window !== 'undefined'

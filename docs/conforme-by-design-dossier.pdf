@@ -12,7 +12,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 2438 >>
+<< /Length 2437 >>
 stream
 0.06 0.11 0.17 rg
 42 790 511 26 re f
@@ -30,7 +30,7 @@ BT /F1 9.4 Tf 42 690 Td (- Application : Le Musee des Souvenirs de 2046 \(React 
 0.12 0.16 0.22 rg
 BT /F1 9.4 Tf 42 675 Td (- Depot GitHub public : https://github.com/Erwan-7/musee-2046) Tj ET
 0.12 0.16 0.22 rg
-BT /F1 9.4 Tf 42 660 Td (- Deploiement Netlify : https://musee-2046.netlify.app) Tj ET
+BT /F1 9.4 Tf 42 660 Td (- Deploiement Netlify : https://musee2046.netlify.app) Tj ET
 0.12 0.16 0.22 rg
 BT /F1 9.4 Tf 42 645 Td (- Mesure d audience publique \(sans login\) : /stats) Tj ET
 0.12 0.16 0.22 rg
@@ -225,15 +225,15 @@ xref
 0000000135 00000 n 
 0000000232 00000 n 
 0000000334 00000 n 
-0000002824 00000 n 
-0000002960 00000 n 
-0000005571 00000 n 
-0000005707 00000 n 
-0000008462 00000 n 
-0000008599 00000 n 
-0000011361 00000 n 
+0000002823 00000 n 
+0000002959 00000 n 
+0000005570 00000 n 
+0000005706 00000 n 
+0000008461 00000 n 
+0000008598 00000 n 
+0000011360 00000 n 
 trailer
 << /Size 13 /Root 1 0 R >>
 startxref
-11499
+11498
 %%EOF
