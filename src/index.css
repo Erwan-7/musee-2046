@@ -1,111 +1,936 @@
+/* Musée des Souvenirs de 2046 — Style Clair & Antique (Marbre, Pierre Calcaire & Laiton) */
+/* Zéro police externe / zéro CDN : 100% polices système (Conforme by Design — CNIL) */
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+  --bg-obsidian: #f7f2e7;
+  --bg-gallery: #efe7d8;
+  --bg-card: #ffffff;
+  --bg-elevated: #fdfaf3;
+  --border-subtle: #dcd0bc;
+  --border-strong: #b8a382;
 
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
+  --text-primary: #1f1b16;
+  --text-secondary: #4e453b;
+  --text-muted: #6e6356;
 
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --accent-gold: #8c5e1a;
+  --accent-gold-bright: #b8842d;
+  --accent-gold-dim: #f5ead2;
+  --accent-emerald: #1c6b53;
+  --accent-emerald-dim: #e2f3ec;
+  --accent-ruby: #9e2a3b;
+  --accent-ruby-dim: #fae6e9;
+  --accent-cobalt: #1d558c;
+  --accent-cobalt-dim: #e3effa;
 
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+  --shadow-card: 0 3px 14px rgba(54, 39, 18, 0.07);
+  --shadow-hover: 0 8px 24px rgba(54, 39, 18, 0.13);
+
+  --font-serif: 'Palatino Linotype', 'Book Antiqua', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-mono: 'Cascadia Code', Consolas, 'Courier New', monospace;
+
+  --font-scale: 1;
+  --radius-sharp: 4px;
+  --radius-sm: 6px;
+  --max-width: 1180px;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
+/* Mode Contraste Fort AAA (Clair Haute Lisibilité — Decathlon N3) */
+html[data-contrast='aaa'] {
+  --bg-obsidian: #ffffff;
+  --bg-gallery: #f2f2f2;
+  --bg-card: #ffffff;
+  --bg-elevated: #f8f8f8;
+  --border-subtle: #333333;
+  --border-strong: #000000;
+  --text-primary: #000000;
+  --text-secondary: #111111;
+  --text-muted: #222222;
+  --accent-gold: #5e3b00;
+  --accent-gold-bright: #5e3b00;
+  --accent-gold-dim: #fff1cc;
+  --accent-emerald: #004d33;
+  --accent-emerald-dim: #d4f7e7;
+  --accent-cobalt: #003566;
+  --accent-cobalt-dim: #d6ebff;
+  --accent-ruby: #7a0016;
+  --accent-ruby-dim: #ffd6de;
+  --shadow-card: none;
+  --shadow-hover: none;
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
+/* Mode Lecture Épurée / Anti-Surcharge Cognitive (Decathlon N3) */
+html[data-reading='clean'] * {
+  animation-duration: 0.001ms !important;
+  transition-duration: 0.001ms !important;
+}
+
+html[data-reading='clean'] .decorative-only {
+  display: none !important;
+}
+
+html[data-reading='clean'] p,
+html[data-reading='clean'] li {
+  line-height: 1.9;
+  letter-spacing: 0.015em;
+  max-width: 65ch;
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+  background: var(--bg-obsidian);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
 }
 
 body {
   margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at top center, #fdfaf4 0%, var(--bg-obsidian) 65%);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent-gold);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent-gold);
+  outline-offset: 2px;
 }
 
 h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  margin: 0 0 0.6rem;
+  line-height: 1.22;
+  color: var(--text-primary);
 }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
 p {
-  margin: 0;
+  margin: 0 0 0.95rem;
+  color: var(--text-secondary);
 }
 
-code,
-.counter {
-  font-family: var(--mono);
+button,
+input,
+select {
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+/* Lien d'évitement clavier */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--text-primary);
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  font-weight: 700;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  left: 0.5rem;
+  top: 0.5rem;
+}
+
+/* Structure générale */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* Bandeau Confort de Visite (Accessibilité simple) */
+.a11y-ribbon {
+  background: var(--bg-gallery);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.45rem 0;
+  font-size: 0.82rem;
+}
+
+.a11y-ribbon-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+
+.a11y-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* En-tête Antique */
+.site-header {
+  background: rgba(255, 253, 249, 0.96);
+  border-bottom: 2px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 10px rgba(54, 39, 18, 0.05);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  padding: 0.8rem 0;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.brand-link:hover {
+  text-decoration: none;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  display: block;
+  color: var(--text-primary);
+}
+
+.brand-sub {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 0.78rem;
+  color: var(--accent-gold);
+}
+
+.main-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  padding: 0.45rem 0.75rem;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sharp);
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.nav-link:hover {
+  color: var(--text-primary);
+  background: var(--bg-gallery);
+  text-decoration: none;
+}
+
+.nav-link.active {
+  color: var(--accent-gold);
+  border-color: var(--accent-gold-bright);
+  background: var(--accent-gold-dim);
+}
+
+.token-pill {
   display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.38rem 0.75rem;
+  border: 1.5px solid var(--accent-gold-bright);
+  background: var(--accent-gold-dim);
+  color: var(--accent-gold);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  border-radius: 999px;
 }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+.main-content {
+  flex: 1;
+  padding: 1.85rem 0 3.25rem;
+}
+
+/* Boutons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.05rem;
+  border: 1.5px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border-radius: var(--radius-sharp);
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 120ms ease, border-color 140ms ease, background-color 140ms ease;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent-gold);
+  background: var(--accent-gold-dim);
+  text-decoration: none;
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--accent-gold);
+  color: #ffffff;
+  border-color: var(--accent-gold);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #724b13;
+  border-color: #724b13;
+  color: #ffffff;
+}
+
+.btn-emerald {
+  background: var(--accent-emerald);
+  color: #ffffff;
+  border-color: var(--accent-emerald);
+}
+
+.btn-emerald:hover:not(:disabled) {
+  background: #145340;
+  border-color: #145340;
+  color: #ffffff;
+}
+
+.btn-ruby {
+  background: var(--accent-ruby-dim);
+  color: var(--accent-ruby);
+  border-color: var(--accent-ruby);
+}
+
+.btn-ruby:hover:not(:disabled) {
+  background: var(--accent-ruby);
+  color: #ffffff;
+}
+
+.btn-sm {
+  padding: 0.3rem 0.65rem;
+  font-size: 0.82rem;
+}
+
+.btn-active {
+  border-color: var(--accent-gold);
+  background: var(--accent-gold-dim);
+  color: var(--accent-gold);
+}
+
+/* Cartes & Cartels de Musée */
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 1.3rem;
+  box-shadow: var(--shadow-card);
+}
+
+.card-interactive {
+  cursor: pointer;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--accent-gold-bright);
+}
+
+.card-accent-gold {
+  border-top: 4px solid var(--accent-gold-bright);
+}
+
+.card-accent-emerald {
+  border-top: 4px solid var(--accent-emerald);
+}
+
+.card-accent-cobalt {
+  border-top: 4px solid var(--accent-cobalt);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-gold);
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  display: block;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border-radius: 999px;
+}
+
+.badge-gold {
+  border-color: var(--accent-gold-bright);
+  background: var(--accent-gold-dim);
+  color: var(--accent-gold);
+}
+
+.badge-emerald {
+  border-color: var(--accent-emerald);
+  background: var(--accent-emerald-dim);
+  color: var(--accent-emerald);
+}
+
+.badge-cobalt {
+  border-color: var(--accent-cobalt);
+  background: var(--accent-cobalt-dim);
+  color: var(--accent-cobalt);
+}
+
+.badge-ruby {
+  border-color: var(--accent-ruby);
+  background: var(--accent-ruby-dim);
+  color: var(--accent-ruby);
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.15rem;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1rem;
+}
+
+/* Fronton Antique (Hero) */
+.hero-panel {
+  background: linear-gradient(180deg, #ffffff 0%, #f5ecdc 100%);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--accent-gold-bright);
+  border-radius: var(--radius-sm);
+  padding: 1.85rem;
+  margin-bottom: 1.85rem;
+  box-shadow: var(--shadow-card);
+}
+
+.hero-panel h1 {
+  font-size: clamp(1.85rem, 3.6vw, 2.7rem);
+  color: var(--text-primary);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.15rem;
+}
+
+/* Frise antique décorative */
+.antique-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-gold-bright), transparent);
+  margin: 1.6rem 0;
+}
+
+/* Jauges de progression */
+.meter-track {
+  width: 100%;
+  height: 9px;
+  background: var(--bg-gallery);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  background: var(--accent-gold-bright);
+  transition: width 220ms ease;
+}
+
+.meter-fill-emerald {
+  background: var(--accent-emerald);
+}
+
+.meter-fill-cobalt {
+  background: var(--accent-cobalt);
+}
+
+/* Souvenir qui s'efface */
+.memory-faded {
+  filter: blur(2.6px);
+  user-select: none;
+  opacity: 0.65;
+}
+
+/* Salon de Jeux Antique (Tapis vert encadré de bois & laiton) */
+.casino-felt {
+  background: linear-gradient(135deg, #174c3c 0%, #113a2e 100%);
+  border: 3px solid #b8842d;
+  border-radius: var(--radius-sm);
+  padding: 1.65rem;
+  color: #faf6ee;
+  box-shadow: var(--shadow-card);
+}
+
+.casino-felt h1,
+.casino-felt h2,
+.casino-felt p {
+  color: #faf6ee;
+}
+
+/* Jetons ronds cliquables */
+.poker-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 68px;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  border: 2px dashed var(--accent-gold-bright);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.poker-chip:hover:not(:disabled),
+.poker-chip.active {
+  background: var(--accent-gold);
+  color: #ffffff;
+  border-style: solid;
+}
+
+/* Frise chronologique interactive */
+.timeline-rail {
+  display: flex;
+  gap: 0.45rem;
+  overflow-x: auto;
+  padding: 0.65rem 0.25rem;
+  margin-bottom: 1.25rem;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.timeline-stop {
+  flex: 0 0 auto;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.timeline-stop.restored {
+  border-color: var(--accent-emerald);
+  background: var(--accent-emerald-dim);
+  color: var(--accent-emerald);
+}
+
+.timeline-stop.selected {
+  border-color: var(--accent-gold);
+  background: var(--accent-gold);
+  color: #ffffff;
+}
+
+/* Tableaux */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.data-table th,
+.data-table td {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+}
+
+.data-table th {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  background: var(--bg-gallery);
+}
+
+.data-table tr.row-highlight {
+  background: var(--accent-cobalt-dim);
+  font-weight: 600;
+}
+
+/* Barre de partage sans traceur */
+.share-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.9rem 1.05rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  margin-top: 1.75rem;
+}
+
+/* Pied de page */
+.site-footer {
+  background: var(--bg-gallery);
+  border-top: 2px solid var(--border-subtle);
+  padding: 1.5rem 0;
+  font-size: 0.86rem;
+}
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.ram-indicator {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent-emerald);
+}
+
+/* Bandeau Jackpot 777 */
+.jackpot-banner {
+  background: linear-gradient(90deg, #8c5e1a, #b8842d, #8c5e1a);
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-weight: 700;
+}
+
+/* Plan interactif du musée */
+.floorplan-room {
+  cursor: pointer;
+  transition: opacity 150ms ease, stroke-width 150ms ease;
+}
+
+.floorplan-room:hover {
+  opacity: 0.92;
+}
+
+/* Modale d'inspection d'œuvre (Cartel interactif) */
+.inspection-panel {
+  background: #fffdf8;
+  border: 2px solid var(--accent-gold-bright);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-hover);
+}
+
+/* ==========================================================================
+   GALERIE 2.5D / PSEUDO-3D ANTIQUE (Zéro WebGL — < 45 Mo RAM Red Bull)
+   ========================================================================== */
+.museum-stage-wrap {
+  position: relative;
+  border: 3px solid var(--accent-gold-bright);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #efe6d5;
+  box-shadow: 0 12px 34px rgba(54, 39, 18, 0.16);
+  margin-bottom: 1.75rem;
+}
+
+.museum-stage-hud {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  padding: 0.7rem 1rem;
+  background: linear-gradient(90deg, #f9f3e6, #efe4ce, #f9f3e6);
+  border-bottom: 2px solid var(--border-strong);
+}
+
+.museum-stage {
+  position: relative;
+  min-height: 460px;
+  perspective: 1050px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 18%, #fffdf7 0%, #f5ecdc 48%, #e2d4bc 100%);
+}
+
+.museum-camera {
+  position: relative;
+  width: 100%;
+  min-height: 460px;
+  transform-style: preserve-3d;
+  transition: transform 260ms ease-out;
+}
+
+/* Plafond à caissons antique en perspective */
+.gallery-ceiling {
+  position: absolute;
+  top: 0;
+  left: -8%;
+  width: 116%;
+  height: 118px;
+  background:
+    repeating-linear-gradient(
+      90deg,
+      rgba(154, 107, 39, 0.14) 0px,
+      rgba(154, 107, 39, 0.14) 2px,
+      transparent 2px,
+      transparent 92px
+    ),
+    linear-gradient(180deg, #e7dac2 0%, #faf5ea 100%);
+  border-bottom: 3px solid #cbb692;
+  transform-origin: top center;
+  transform: rotateX(-38deg);
+  pointer-events: none;
+}
+
+/* Sol en damier de marbre clair en perspective 3D */
+.gallery-floor {
+  position: absolute;
+  bottom: -14px;
+  left: -18%;
+  width: 136%;
+  height: 195px;
+  background-color: #f4ece0;
+  background-image:
+    linear-gradient(45deg, #e4d6be 25%, transparent 25%),
+    linear-gradient(-45deg, #e4d6be 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #e4d6be 75%),
+    linear-gradient(-45deg, transparent 75%, #e4d6be 75%);
+  background-size: 64px 64px;
+  background-position: 0 0, 0 32px, 32px -32px, -32px 0;
+  border-top: 3px solid #bfa780;
+  transform-origin: bottom center;
+  transform: rotateX(58deg);
+  pointer-events: none;
+}
+
+/* Colonnes ioniques gauche & droite */
+.gallery-column {
+  position: absolute;
+  top: 28px;
+  bottom: 58px;
+  width: 34px;
+  background: repeating-linear-gradient(
+    90deg,
+    #f9f4ea 0px,
+    #f9f4ea 5px,
+    #ded0b8 5px,
+    #ded0b8 8px
+  );
+  border-left: 2px solid #c2ab86;
+  border-right: 2px solid #c2ab86;
+  box-shadow: 4px 0 14px rgba(54, 39, 18, 0.12);
+  pointer-events: none;
+}
+
+.gallery-column-left {
+  left: 14px;
+}
+
+.gallery-column-right {
+  right: 14px;
+}
+
+/* Scène intérieure des 3 alcôves (mur gauche, centre, mur droit) */
+.gallery-room-layout {
+  position: relative;
+  z-index: 4;
+  display: grid;
+  grid-template-columns: 1fr 1.18fr 1fr;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 2.3rem 3.5rem 2.6rem;
+  min-height: 460px;
+}
+
+.gallery-wall-left {
+  transform: perspective(900px) rotateY(15deg) translateZ(8px);
+  transform-origin: left center;
+}
+
+.gallery-wall-center {
+  transform: perspective(900px) translateZ(20px);
+}
+
+.gallery-wall-right {
+  transform: perspective(900px) rotateY(-15deg) translateZ(8px);
+  transform-origin: right center;
+}
+
+/* Cadre de tableau doré interactif accroché au mur */
+.gallery-frame {
+  width: 100%;
+  text-align: left;
+  background: #fffdf8;
+  border: 6px solid #b58434;
+  outline: 2px solid #e6cfa2;
+  outline-offset: -9px;
+  border-radius: 3px;
+  padding: 0.95rem;
+  box-shadow:
+    0 14px 28px rgba(48, 34, 14, 0.2),
+    inset 0 0 18px rgba(184, 132, 45, 0.14);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  color: var(--text-primary);
+}
+
+.gallery-frame:hover,
+.gallery-frame:focus-visible {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow:
+    0 20px 36px rgba(48, 34, 14, 0.28),
+    0 0 0 3px #dfb256;
+}
+
+/* Arche antique centrale (passage vers les salles) */
+.antique-arch {
+  background: linear-gradient(180deg, #fffdf8 0%, #f3e6cf 100%);
+  border: 4px solid #b58434;
+  border-radius: 130px 130px 6px 6px;
+  padding: 1.55rem 1.25rem 1.25rem;
+  text-align: center;
+  box-shadow:
+    0 14px 30px rgba(48, 34, 14, 0.18),
+    inset 0 8px 20px rgba(154, 107, 39, 0.12);
+}
+
+.antique-arch-emerald {
+  background: linear-gradient(180deg, #1b5a46 0%, #113a2d 100%);
+  border-color: #c89843;
+  color: #faf6ee;
+}
+
+.antique-arch-emerald h3,
+.antique-arch-emerald p {
+  color: #faf6ee;
+}
+
+.antique-arch-cobalt {
+  background: linear-gradient(180deg, #edf5fc 0%, #d8e9f8 100%);
+  border-color: #1d558c;
+}
+
+/* Barre de déplacement au pied de la scène 2.5D */
+.museum-walk-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.8rem 1.1rem;
+  background: #f5ecdc;
+  border-top: 2px solid var(--border-strong);
+}
+
+/* Récit du Conservateur sous la galerie */
+.curator-scroll {
+  background: #fffdf8;
+  border: 1.5px solid var(--border-strong);
+  border-left: 5px solid var(--accent-gold-bright);
+  border-radius: 4px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.35rem;
+}
+
+@media (max-width: 900px) {
+  .gallery-room-layout {
+    grid-template-columns: 1fr;
+    padding: 1.25rem 1.25rem 1.75rem;
+  }
+  .gallery-wall-left,
+  .gallery-wall-center,
+  .gallery-wall-right {
+    transform: none;
+  }
+  .gallery-column {
+    display: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-panel {
+    padding: 1.25rem;
+  }
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
